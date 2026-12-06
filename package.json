@@ -1,0 +1,12 @@
+{
+  "name": "pagemcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn any open web page into a permissioned MCP server.",
+  "main": "server/bridge.js",
+  "scripts": {
+    "start": "node server/bridge.js",
+    "verify": "node server/verify.js"
+  },
+  "license": "MIT"
+}

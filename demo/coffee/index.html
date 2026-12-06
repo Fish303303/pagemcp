@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山止咖啡 · 平江路店</title>
+<meta name="description" content="平江路的一家小咖啡店，手冲、拿铁和每天现烤的可颂。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "山止咖啡",
+  "description": "平江路的一家小咖啡店，手冲、拿铁和每天现烤的可颂。",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "平江路 27 号",
+    "addressLocality": "苏州",
+    "addressRegion": "江苏",
+    "postalCode": "215000"
+  },
+  "telephone": "0512-0000-0000",
+  "openingHours": "Mo-Su 10:00-20:00",
+  "priceRange": "¥25-45",
+  "servesCuisine": "咖啡"
+}
+</script>
+<script type="application/json" id="pagemcp-info">
+{
+  "menu": [
+    {"name": "手冲 · 耶加雪菲", "price": "32"},
+    {"name": "燕麦拿铁", "price": "28"},
+    {"name": "黄油可颂", "price": "18"},
+    {"name": "桂花冷萃", "price": "30"}
+  ],
+  "reservation": "接受 1-6 人订位，至少提前 2 小时。"
+}
+</script>
+<style>
+  :root{--paper:#f4efe4;--ink:#1e1b16;--muted:#7b7163;--line:#d9cfbd;--accent:#9c3d2e;--card:#fbf8f1}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--paper);color:var(--ink);font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;line-height:1.8}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  header{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+  .brand{font-size:20px;letter-spacing:.22em}
+  header nav a{color:var(--muted);text-decoration:none;margin-left:24px;font-size:13px;letter-spacing:.12em}
+  .hero{padding:82px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
+  .kicker{font-size:12px;letter-spacing:.34em;color:var(--accent);margin-bottom:18px}
+  h1{font-size:64px;line-height:1.2;font-weight:500;letter-spacing:.06em}
+  .lede{margin-top:22px;color:var(--muted);font-size:16px;max-width:30em}
+  .stamp{margin-top:30px;display:flex;gap:34px;font-size:12.5px;color:var(--muted);letter-spacing:.08em}
+  .stamp b{display:block;font-size:16px;color:var(--ink);font-weight:500;letter-spacing:.06em}
+  .hero-art{aspect-ratio:4/5;border-radius:6px;background:
+    radial-gradient(circle at 32% 24%, #d9b98f 0 12%, transparent 13%),
+    radial-gradient(circle at 68% 40%, #b56a52 0 16%, transparent 17%),
+    linear-gradient(160deg,#cbb797,#8f6b52 55%,#3d2f26);position:relative;overflow:hidden}
+  .hero-art:after{content:"山止";position:absolute;left:26px;bottom:18px;color:#f6efe3;font-size:34px;letter-spacing:.3em;opacity:.9}
+  section{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-title{font-size:13px;letter-spacing:.3em;color:var(--accent);margin-bottom:26px}
+  .menu{display:grid;grid-template-columns:1fr 1fr;gap:0 52px}
+  .menu-item{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px dashed var(--line);font-size:16px}
+  .menu-item small{color:var(--muted);font-size:12px;letter-spacing:.06em}
+  .menu-item b{font-weight:500;color:var(--accent)}
+  .split{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+  .info p{margin-bottom:12px;color:var(--muted);font-size:14px}
+  .info strong{color:var(--ink);font-weight:500}
+  form{background:var(--card);border:1px solid var(--line);padding:30px;border-radius:4px}
+  form h3{font-size:22px;font-weight:500;letter-spacing:.08em;margin-bottom:6px}
+  form .hint{font-size:12.5px;color:var(--muted);margin-bottom:22px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-size:11.5px;letter-spacing:.16em;color:var(--muted);margin:14px 0 6px}
+  input,select,textarea{width:100%;border:1px solid var(--line);background:#fffdf8;padding:11px 12px;font:14px/1.5 "Songti SC",serif;color:var(--ink);border-radius:2px;outline:none}
+  input:focus,select:focus,textarea:focus{border-color:var(--accent)}
+  button{margin-top:20px;width:100%;background:var(--accent);color:#fff;border:none;padding:13px;font:14px/1 "Songti SC",serif;letter-spacing:.28em;cursor:pointer;border-radius:2px}
+  button:hover{background:#843226}
+  .confirm{display:none;margin-top:20px;padding:16px 18px;background:#eef3e7;border:1px solid #c9d6ba;color:#3c4a2e;font-size:14px;line-height:1.8}
+  footer{padding:34px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.1em;display:flex;justify-content:space-between}
+  @media(max-width:820px){.hero,.split{grid-template-columns:1fr}.hero{padding-top:52px}h1{font-size:44px}.menu{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">山止咖啡</div>
+    <nav><a href="#menu">菜单</a><a href="#visit">来店</a><a href="#reserve">订位</a></nav>
+  </header>
+
+  <section class="hero" style="border-top:none">
+    <div>
+      <div class="kicker">平 江 路 · 2 7 号</div>
+      <h1>一杯慢咖啡，<br>坐到巷子安静下来。</h1>
+      <p class="lede">每天十点开门，手冲豆单会换。可颂是早上现烤的，卖完为止。</p>
+      <div class="stamp">
+        <div><b>10:00 — 20:00</b>每天营业</div>
+        <div><b>1 — 6 人</b>可提前订位</div>
+      </div>
+    </div>
+    <div class="hero-art"></div>
+  </section>
+
+  <section id="menu">
+    <div class="sec-title">M E N U</div>
+    <div class="menu">
+      <div class="menu-item"><span>手冲 · 耶加雪菲<small> 柑橘 / 茉莉</small></span><b>32</b></div>
+      <div class="menu-item"><span>燕麦拿铁<small> 深烘</small></span><b>28</b></div>
+      <div class="menu-item"><span>黄油可颂<small> 每日现烤</small></span><b>18</b></div>
+      <div class="menu-item"><span>桂花冷萃<small> 秋季限定</small></span><b>30</b></div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="split">
+      <div class="info">
+        <div class="sec-title">来 店</div>
+        <p><strong>地址</strong><br>苏州市姑苏区平江路 27 号</p>
+        <p><strong>电话</strong><br>0512-0000-0000</p>
+        <p><strong>营业</strong><br>周一至周日 10:00 — 20:00</p>
+        <p>巷口有少量停车位，满了可以停到平江路地下车库。</p>
+      </div>
+
+      <form id="reserve" data-pagemcp-title="订位">
+        <h3>订个位子</h3>
+        <div class="hint">1 到 6 人，至少提前 2 小时。我们会回你电话确认。</div>
+        <div class="row">
+          <div><label>怎么称呼</label><input name="name" required placeholder="你的名字"></div>
+          <div><label>电话</label><input name="phone" type="tel" required placeholder="方便联系的号码"></div>
+        </div>
+        <div class="row">
+          <div><label>日期</label><input name="date" type="date" required></div>
+          <div><label>时间</label><input name="time" type="time" required></div>
+        </div>
+        <div class="row">
+          <div><label>几位</label>
+            <select name="guests" required>
+              <option value="1">1 位</option>
+              <option value="2" selected>2 位</option>
+              <option value="3">3 位</option>
+              <option value="4">4 位</option>
+              <option value="5">5 位</option>
+              <option value="6">6 位</option>
+            </select>
+          </div>
+          <div><label>想坐哪</label>
+            <select name="seat">
+              <option value="window">靠窗</option>
+              <option value="bar">吧台</option>
+              <option value="courtyard">院子</option>
+            </select>
+          </div>
+        </div>
+        <label>备注</label>
+        <textarea name="notes" rows="2" placeholder="有忌口或需要儿童座椅，写在这里"></textarea>
+        <button type="submit">递 交 订 位</button>
+        <div class="confirm" data-pagemcp-confirm>订位已收到。我们会在营业时间内给你回电确认。</div>
+      </form>
+    </div>
+  </section>
+
+  <footer><span>山止咖啡 · 平江路店</span><span>慢一点，也很好</span></footer>
+</div>
+
+<script>
+  document.getElementById('reserve').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var form = this;
+    var name = form.querySelector('[name=name]').value || '你';
+    var date = form.querySelector('[name=date]').value;
+    var time = form.querySelector('[name=time]').value;
+    var guests = form.querySelector('[name=guests]').value;
+    var box = form.querySelector('[data-pagemcp-confirm]');
+    box.textContent = name + '，' + (date || '那天') + ' ' + (time || '') + ' 的 ' + guests + ' 个位子，先给你留着。我们回电确认。';
+    box.style.display = 'block';
+  });
+</script>
+<script src="../../runtime/pagemcp.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "PageMCP",
+  "version": "0.1.0",
+  "description": "Turn any tab into a permissioned MCP server. Every action asks you first; results are signed.",
+  "permissions": ["activeTab", "scripting", "tabs", "storage"],
+  "host_permissions": ["http://127.0.0.1:8765/*", "http://127.0.0.1:8770/*"],
+  "action": {
+    "default_title": "PageMCP",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PageMCP · demos</title>
+<style>
+  :root{--bg:#0d1117;--fg:#e6edf3;--dim:#8b949e;--line:#21262d;--green:#3fb950}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+  .wrap{max-width:1000px;margin:0 auto;padding:70px 26px}
+  .kicker{font-size:11px;letter-spacing:.22em;color:var(--green);text-transform:uppercase}
+  h1{font-size:clamp(38px,6vw,64px);line-height:1.05;letter-spacing:-.02em;margin:12px 0 16px}
+  .lede{color:var(--dim);max-width:44em;margin-bottom:40px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  a.card{display:block;border:1px solid var(--line);border-radius:12px;padding:22px;text-decoration:none;color:var(--fg);background:#11161d;transition:.15s}
+  a.card:hover{border-color:var(--green);transform:translateY(-2px)}
+  .tag{font-size:10px;letter-spacing:.16em;color:var(--green);text-transform:uppercase}
+  h2{font-size:20px;margin:22px 0 6px;letter-spacing:-.01em}
+  p{color:var(--dim);font-size:13px;margin:0}
+  .foot{margin-top:38px;color:var(--dim);font-size:12px;border-top:1px solid var(--line);padding-top:16px}
+  code{color:#79c0ff;font:12px ui-monospace,Menlo,monospace}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">PageMCP</div>
+  <h1>Three pages.<br>One runtime.</h1>
+  <p class="lede">Each page exposes a different set of tools at runtime. Open one, look for the badge at the bottom right, then run the matching client demo. Every action asks first; every result is signed.</p>
+
+  <div class="grid">
+    <a class="card" href="coffee/">
+      <div class="tag">static · JSON-LD + form</div>
+      <h2>山止咖啡</h2>
+      <p>A small coffee shop. 3 tools: read it, book a table, verify the receipt.</p>
+    </a>
+    <a class="card" href="dynamic-shop/">
+      <div class="tag">late-rendered DOM</div>
+      <h2>NORTH SUPPLY</h2>
+      <p>Products and a booking form appear 600 ms after load. The runtime re-reads the live DOM.</p>
+    </a>
+    <a class="card" href="wedding/">
+      <div class="tag">event · RSVP · calendar</div>
+      <h2>周予安 &amp; 许南枝</h2>
+      <p>5 tools: event details, RSVP, map, and an .ics download.</p>
+    </a>
+  </div>
+
+  <div class="foot">
+    Client demo: <code>python client/mcp_client.py demo coffee</code><br>
+    Add <code>?auto=1</code> to skip the permission modal in automated tests.
+  </div>
+</div>
+</body>
+</html>
