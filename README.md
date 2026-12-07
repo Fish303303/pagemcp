@@ -48,27 +48,25 @@ Agent / MCP client (client/mcp_client.py)
 
 ## Quick start
 
-Requirements: Node.js 18+ and Python 3.10+ (the Python client is stdlib only).
+Requirements: Node.js 18+. Python 3.10+ is only needed if you use the Python client.
 
 ```bash
-# 1. start the bridge
-node server/bridge.js
-
-# 2. serve the demo pages (separate terminal)
-python -m http.server 8770 --bind 127.0.0.1 --directory .
-
-# 3. open a demo
-#    http://127.0.0.1:8770/demo/coffee/
-#    (append ?auto=1 to skip the permission modal in automated tests)
-
-# 4. list tools and run an end-to-end demo
-python client/mcp_client.py list
-python client/mcp_client.py demo coffee
-python client/mcp_client.py demo shop
-python client/mcp_client.py demo wedding
+# one command: starts the bridge, serves the demo pages, opens the coffee shop
+node tools/demo.mjs
 ```
 
-The bridge prints nothing to stdout except MCP responses; logs go to stderr.
+Then, in a second terminal:
+
+```bash
+node tools/mcp-demo.mjs        # read the page, book a table, verify the receipt
+node tools/mcp-demo.mjs info   # read only
+node tools/mcp-demo.mjs list   # just list the tools the page exposes
+```
+
+The bridge prints nothing to stdout except MCP responses; its logs go to stderr.
+Ctrl+C in the first terminal stops the bridge and the static server.
+
+The Python client is still there if you prefer it: `python client/mcp_client.py demo coffee`.
 
 ## Browser extension
 

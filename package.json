@@ -6,7 +6,9 @@
   "main": "server/bridge.js",
   "scripts": {
     "start": "node server/bridge.js",
-    "verify": "node server/verify.js"
+    "verify": "node server/verify.js",
+    "demo": "node tools/demo.mjs",
+    "demo:client": "node tools/mcp-demo.mjs"
   },
   "license": "MIT"
 }
