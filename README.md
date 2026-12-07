@@ -13,6 +13,9 @@ No account. No cloud. The page never leaves the machine.
 
 *Every action stops at a human. Every result comes back signed.*
 
+**30s demo:** [docs/demo.mp4](docs/demo.mp4) — read, human confirm, signed receipt, local verify. 三十秒，一次跑通。
+
+
 ## Why
 
 There are roughly a billion websites and only a few thousand MCP servers. A coffee shop,
